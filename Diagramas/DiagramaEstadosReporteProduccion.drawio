@@ -25,7 +25,7 @@
         <mxCell id="3CnR8l-dF9d-bT0vo-M_-80" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=16;fontFamily=Arial;spacing=8;" value="CORRECCION SOLICITADA&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;Se devuelven observaciones al establecimiento.&lt;/span&gt;" vertex="1">
           <mxGeometry height="105" width="280" x="640" y="331.5" as="geometry" />
         </mxCell>
-        <mxCell id="3CnR8l-dF9d-bT0vo-M_-81" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=16;fontFamily=Arial;spacing=8;" value="APROVADO&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;La información queda aprobada para el período.&lt;/span&gt;" vertex="1">
+        <mxCell id="3CnR8l-dF9d-bT0vo-M_-81" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=16;fontFamily=Arial;spacing=8;" value="APROBADO&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;La información queda aprobada para el período.&lt;/span&gt;" vertex="1">
           <mxGeometry height="105" width="300" x="1070" y="331.5" as="geometry" />
         </mxCell>
         <mxCell id="3CnR8l-dF9d-bT0vo-M_-82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;fontFamily=Arial;spacing=8;" value="CERRADO&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;El período queda cerrado. No se permiten modificaciones regulares.&lt;/span&gt;" vertex="1">
